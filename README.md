@@ -37,4 +37,40 @@ amacıyla hazırlıyorum.
 
 ### 📚 Dersler
 
-Üniversite eğitimim kapsamında hazırladığım ders uygulamalarını, araştırmaları, sunum
+Üniversite eğitimim kapsamında hazırladığım ders uygulamalarını, araştırmaları, sunumları, vize ve final çalışmalarını içerir.
+
+Bu bölümde Büyük Veri Analitiği, Makine Öğrenmesi, Müşteri Analitiği, Sağlık Analitiği, Veri Görselleştirme ve Raporlama gibi alanlarda yaptığım çalışmalar bulunmaktadır.
+
+### 👩‍💻 Kişisel Projeler
+
+Kendi ilgi alanlarım doğrultusunda geliştirdiğim bireysel projeler ve uygulamalar.
+
+### 📖 Kurs Çalışmaları
+
+Katıldığım eğitim ve kurslar kapsamında hazırladığım alıştırmalar ve uygulamalı çalışmalar.
+
+### 🔬 Özel Çalışmalar
+
+Bağımsız araştırmalarım, denemelerim ve farklı teknik konularda geliştirdiğim çalışmalar.
+
+### 🌐 Platform Çalışmaları
+
+Çevrim içi platformlarda gerçekleştirdiğim uygulamalar ve proje çalışmaları.
+
+### 📊 Portföy Projeleri
+
+Veri analizi, istatistik ve iş zekâsı becerilerimi bir arada kullandığım, kapsamlı biçimde belgelendirdiğim projeler.
+
+📂 [Portföy Projelerimi İncele](Portfolyo-Projeleri)
+
+---
+
+## 🔄 Portföyün Gelişimi
+
+Bu depo gelişmeye devam eden bir çalışma arşividir. Yeni ders uygulamaları, analizler ve projeler tamamlandıkça ilgili klasörlere eklenmekte ve açıklamalar güncellenmektedir.
+
+---
+
+*Öğrenmeye, araştırmaya ve veriden anlamlı sonuçlar üretmeye devam ediyorum.*
+
+🔗 [GitHub Profilim](https://github.com/GulfizPOYRAZ)
