@@ -1,17 +1,20 @@
 # Klinik Tez Yazımı ve Biyostatistik Analizi
 
-Bu çalışma, klinik bir yüksek lisans araştırması kapsamında akademik tez yazımı, veri hazırlama, biyostatistiksel analiz ve sonuçların raporlanması süreçlerini içermektedir.
+## Proje Hakkında
 
-## Çalışmanın Kapsamı
+Bu proje, klinik araştırma verilerinin Python ile hazırlanması, temizlenmesi, biyostatistiksel yöntemlerle analiz edilmesi ve sonuçların görselleştirilmesi amacıyla yürütülen bir çalışmadır.
 
-Araştırma iki gruptan oluşan toplam 80 katılımcı üzerinden yürütülmüştür:
+GitHub'da paylaşılan analiz örneğinde, gerçek katılımcı verileri yerine **80 sentetik katılımcı kaydı** kullanılmıştır.
 
-- 40 klinik grup
+Çalışma, veri analizi ve biyostatistiksel raporlama süreçlerini uygulamalı olarak göstermektedir.
+
+## Veri Seti
+
+- 40 hasta grubu
 - 40 kontrol grubu
+- Toplam 80 sentetik katılımcı
 
-Çalışmada odyolojik ve vestibüler değerlendirmeler birlikte ele alınmıştır.
-
-## Değerlendirilen Veriler
+İncelenen veri türleri:
 
 - Saf ses odyometrisi
 - Konuşma odyometrisi
@@ -20,44 +23,80 @@ Araştırma iki gruptan oluşan toplam 80 katılımcı üzerinden yürütülmü�
 - Video Head Impulse Test (vHIT)
 - Videonistagmografi (VNG)
 
-## Analiz Süreci
-
-- Veri temizleme ve kalite kontrol
-- Kayıt eşleştirme ve veri bütünlüğü kontrolleri
-- Tanımlayıcı istatistikler
-- Normalite değerlendirmesi
-- Hasta ve kontrol grubu karşılaştırmaları
-- Kategorik değişken analizleri
-- Korelasyon analizleri
-- vHIT kanal düzlemlerinin değerlendirilmesi
-- VNG nistagmus ve okülomotor bulgularının analizi
-- Sonuçların Excel tabloları halinde raporlanması
-
 ## Kullanılan Teknolojiler
 
 - Python
 - Pandas
 - NumPy
 - SciPy
-- Excel
+- Matplotlib
+- Microsoft Excel
+- Google Colab
 
-## GitHub Sürümü
+## Analiz Yöntemleri
 
-Bu repoda kullanılan veri seti sentetiktir.
+Veri hazırlama ve kalite kontrol işlemlerinin ardından aşağıdaki istatistiksel yöntemler uygulanmıştır:
 
-Gerçek katılımcı isimleri, klinik kayıtlar, kişisel bilgiler ve özgün araştırma belgeleri paylaşılmamıştır. Sentetik veri seti, özgün çalışmanın değişken yapısını ve analiz akışını temsil edecek şekilde hazırlanmıştır.
+- Tanımlayıcı istatistikler
+- Shapiro–Wilk normallik testi
+- Bağımsız örneklem t testi
+- Welch t testi
+- Mann–Whitney U testi
+- Ki-kare testi
+- Fisher kesin testi
+- Spearman korelasyon analizi
+- Friedman testi
 
-## Dosyalar
+## Görselleştirme Çalışmaları
 
-- `Klinik_Tez_Biyostatistik_Analizi.py`  
-  Veri hazırlama ve biyostatistiksel analiz kodu.
+Matplotlib kullanılarak altı görsel hazırlanmıştır.
 
-- `Klinik_Tez_Sentetik_Veriler.xlsx`  
-  40 hasta ve 40 kontrol olmak üzere 80 sentetik katılımcıdan oluşan örnek veri seti.
+### 1. DHI Hasta ve Kontrol Karşılaştırması
 
-- `Klinik_Biyostatistik_Analiz_Sonuclari.xlsx`  
-  Python analizleri sonucunda oluşturulan istatistiksel çıktı tabloları.
+![DHI Grup Karşılaştırması](01_DHI_Hasta_Kontrol_Karsilastirmasi.png)
 
-## Gizlilik
+### 2. DHI Puanlarının Dağılımı
 
-Bu proje portföy amacıyla anonimleştirilmiş ve sentetik veriler kullanılarak hazırlanmıştır. Gerçek hasta verileri ve kişisel bilgiler GitHub üzerinde paylaşılmamaktadır.
+![DHI Dağılımı](02_DHI_Dagilimi_Hasta_Kontrol.png)
+
+### 3. İşitme Kaybı Dereceleri
+
+![İşitme Kaybı](03_Isitme_Kaybi_Dereceleri.png)
+
+### 4. DHI ve İşitme Düzeyi Korelasyonu
+
+![Korelasyon Analizi](04_DHI_Isitme_Korelasyonu_Ozet.png)
+
+### 5. İstatistiksel Grup Karşılaştırması
+
+![İstatistiksel Karşılaştırma](05_Istatistiksel_Grup_Karsilastirmasi.png)
+
+### 6. Genel Bulgular ve Analiz Yöntemleri
+
+![Genel Bulgular](06_Genel_Bulgular_ve_Yontemler.png)
+
+## Temel Bulgular
+
+Sentetik veri setinde:
+
+- Hasta grubunun ortalama işitme eşiği kontrol grubundan yüksek bulunmuştur.
+- Hasta grubunun konuşmayı ayırt etme ortalaması daha düşüktür.
+- DHI toplam puanları hasta grubunda daha yüksektir.
+- Üç ölçütün grup karşılaştırmalarında p < 0,001 sonucu elde edilmiştir.
+- DHI puanı ile işitme eşiği arasındaki grup içi Spearman korelasyonları istatistiksel olarak anlamlı bulunmamıştır.
+
+## Proje Dosyaları
+
+- `Klinik_Tez_Sentetik_Veriler.xlsx` — Sentetik veri seti
+- `Klinik_Tez_Biyostatistik_Analizi.py` — İstatistiksel analiz kodu
+- `Klinik_Biyostatistik_Analiz_Sonuclari.xlsx` — Analiz sonuçları
+- `Klinik_Tez_Sentetik_Veriler_analizi.ipynb` — Google Colab analiz ve görselleştirme not defteri
+- `01–06` numaralı PNG dosyaları — Portföy grafik ve rapor görselleri
+
+## Çalışmanın Sınırlılıkları
+
+Paylaşılan örnek çalışma sentetik veriler üzerinden hazırlanmıştır. Sonuçlar gerçek hastalara veya farklı klinik popülasyonlara genellenemez.
+
+İstatistiksel ilişkiler tek başına nedensellik kanıtı olarak değerlendirilmemelidir.
+
+Bu depo, Python ile klinik veri analizi, istatistiksel değerlendirme, görselleştirme ve raporlama becerilerini göstermek amacıyla sunulmaktadır.
