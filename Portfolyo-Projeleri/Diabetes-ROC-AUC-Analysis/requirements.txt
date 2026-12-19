@@ -1,0 +1,14 @@
+# Direct analysis dependencies identified in the English notebook.
+# Versions recorded in the original workbook (22_Yazilim_Surumleri):
+pandas==2.2.3
+scikit-learn==1.6.1
+
+# Required by the notebook; original versions were not recorded.
+# Unpinned: exact original model serialization is not guaranteed.
+numpy
+matplotlib
+joblib
+openpyxl
+
+# Google Colab supplies google.colab; it is not a pip dependency here.
+# Python and transitive dependency versions were not recorded.

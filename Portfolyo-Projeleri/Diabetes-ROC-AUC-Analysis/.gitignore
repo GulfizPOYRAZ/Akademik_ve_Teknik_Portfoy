@@ -1,0 +1,13 @@
+# Keep all original data and detailed local execution artifacts private
+.private_runs/
+*.csv
+*.joblib
+*.pkl
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+Diabetes_Analysis_Results_EN.xlsx
+Diabetes_Analysis_Results.xlsx
+Diabetes_Prediction_ROC_AUC_Analysis_EN.ipynb
+Diabetes_Prediction_ROC_AUC_Analysis_EN(1).ipynb
