@@ -21,3 +21,5 @@ Bu proje, **Dijital Üniversite'deki Veri Analitiği dersleri** (Prof. Dr. Burha
 - Değişken atama operatörleri (`<-`, `=`, `->`), büyük/küçük harf duyarlılığı ve adlandırma kuralları
 - Temel R veri türleri (`numeric`, `integer`, `character`, `logical`) ve `class()` doğrulaması
 - `c()` fonksiyonu ile farklı veri türlerini birleştirme ve `character` tip dönüşümü analizi
+
+- **Veri Seti:** [Acil_Servis_Verileri_TR.csv](../../../Portfolyo-Projeleri/Acil-Servis-Veri-Analizi/Acil_Servis_Verileri_TR.csv) — Tüm analizlerin omurga veri seti *(mevcut dosyaya tıklanabilir bağlantı; tekrar kopyalanmadı)*
